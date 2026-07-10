@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f3f4f6;
+  background-image: url("https://content.wepik.com/statics/243864671/preview-page0.jpg");
+  
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.product-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+    background-image: url("https://content.wepik.com/statics/243864671/preview-page0.jpg");
+}
+
+.card {
+  background: rgb(218, 195, 101);
+  width: 250px;
+  padding: 15px;
+  border-radius: 50px;
+  box-shadow: 0px 2px 8px rgb(188, 186, 122);
+    background-image: url("https://content.wepik.com/statics/243864671/preview-page0.jpg");
+
+}
+
+.card img {
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: pink;
+  color: rgb(22, 22, 21);
+  cursor: pointer;
+  border-radius: 5px;
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.5GGzAjDOH3CoqXAY7q7yoAHaEK?r=0&pid=Api&P=0&h=180");
+
+}
+
+.cart {
+  margin-top: 40px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px;
+}
+
+.checkout {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+}
